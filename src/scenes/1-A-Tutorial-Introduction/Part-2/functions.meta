@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "timeEvents": [
+    {
+      "name": "start",
+      "targetTime": 0.6
+    }
+  ],
+  "seed": 3336571573
+}

@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "timeEvents": [
+    {
+      "name": "start",
+      "targetTime": 7.081919387498168
+    },
+    {
+      "name": "file",
+      "targetTime": 17.081919387498168
+    },
+    {
+      "name": "zeros",
+      "targetTime": 25.38191938749817
+    },
+    {
+      "name": "ones",
+      "targetTime": 27.111422736024508
+    },
+    {
+      "name": "metadata",
+      "targetTime": 32.72760307797914
+    },
+    {
+      "name": "stream",
+      "targetTime": 47.10433964084453
+    },
+    {
+      "name": "stream in c",
+      "targetTime": 51.788077249335025
+    },
+    {
+      "name": "bytes",
+      "targetTime": 57.388077249335005
+    },
+    {
+      "name": "arrow",
+      "targetTime": 61.184317146172845
+    },
+    {
+      "name": "moveBytes",
+      "targetTime": 69.08782937277152
+    },
+    {
+      "name": "a",
+      "targetTime": 73.97760584704545
+    },
+    {
+      "name": "toNumber",
+      "targetTime": 78.3640609740231
+    },
+    {
+      "name": "toBinary",
+      "targetTime": 81.71576592331314
+    },
+    {
+      "name": "b",
+      "targetTime": 85.8185895488416
+    },
+    {
+      "name": "utf8",
+      "targetTime": 88.78560256767258
+    },
+    {
+      "name": "#",
+      "targetTime": 92.39001818141436
+    },
+    {
+      "name": "hello word program first line",
+      "targetTime": 96.89001818141436
+    },
+    {
+      "name": "hello word program completed",
+      "targetTime": 103.26600013580261
+    },
+    {
+      "name": "compilation-and-run",
+      "targetTime": 110.19196743397909
+    },
+    {
+      "name": "swapped-main",
+      "targetTime": 112.19196743397909
+    },
+    {
+      "name": "highlighting-cascade",
+      "targetTime": 113.19196743397909
+    },
+    {
+      "name": "string-change",
+      "targetTime": 128.19196743397907
+    },
+    {
+      "name": "main-similarity",
+      "targetTime": 132.19196743397907
+    },
+    {
+      "name": "special-sequences",
+      "targetTime": 135.80919584716335
+    },
+    {
+      "name": "hl #include <stdio.h>",
+      "targetTime": 140.04303159316
+    },
+    {
+      "name": "hl #include",
+      "targetTime": 143.67985473330717
+    },
+    {
+      "name": "hl <stdio.h>",
+      "targetTime": 148.26268849221273
+    },
+    {
+      "name": "hl user_defined",
+      "targetTime": 150.86268849221273
+    },
+    {
+      "name": "restored stdio",
+      "targetTime": 157.94912002541042
+    },
+    {
+      "name": "single sequences",
+      "targetTime": 164.3491200254104
+    },
+    {
+      "name": "spaces",
+      "targetTime": 168.3491200254104
+    },
+    {
+      "name": "brackets",
+      "targetTime": 170.546683765495
+    },
+    {
+      "name": "all-inside-brackets",
+      "targetTime": 172.546683765495
+    },
+    {
+      "name": "exercises",
+      "targetTime": 175.33415580333374
+    },
+    {
+      "name": "end-getting-started",
+      "targetTime": 201.33415580333374
+    }
+  ],
+  "seed": 1223097245
+}

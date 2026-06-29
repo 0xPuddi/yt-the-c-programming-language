@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "timeEvents": [
+    {
+      "name": "start",
+      "targetTime": 16.118891327828678
+    },
+    {
+      "name": "lower-clean",
+      "targetTime": 25.013642903651967
+    },
+    {
+      "name": "upper-clean",
+      "targetTime": 30.599190817472454
+    },
+    {
+      "name": "step-clean",
+      "targetTime": 36.24156396016812
+    },
+    {
+      "name": "clean-variables",
+      "targetTime": 40.82711187398861
+    },
+    {
+      "name": "hardcoded-variables",
+      "targetTime": 46.487904962969694
+    },
+    {
+      "name": "LOWER",
+      "targetTime": 53.487904962969694
+    },
+    {
+      "name": "UPPER",
+      "targetTime": 58.487904962969694
+    },
+    {
+      "name": "STEP",
+      "targetTime": 63.487904962969694
+    },
+    {
+      "name": "defined-macros",
+      "targetTime": 71.09066437549866
+    },
+    {
+      "name": "define-syntax",
+      "targetTime": 93.12160767716867
+    }
+  ],
+  "seed": 2128016373
+}

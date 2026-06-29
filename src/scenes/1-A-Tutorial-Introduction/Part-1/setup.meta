@@ -1,0 +1,26 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "start",
+      "targetTime": 6.127612761276127
+    },
+    {
+      "name": "setup1",
+      "targetTime": 24.76119161167003
+    },
+    {
+      "name": "setup2",
+      "targetTime": 45.01590348786251
+    },
+    {
+      "name": "setup3",
+      "targetTime": 61.827327181956036
+    },
+    {
+      "name": "end",
+      "targetTime": 64.77087633555351
+    }
+  ],
+  "seed": 3168426437
+}

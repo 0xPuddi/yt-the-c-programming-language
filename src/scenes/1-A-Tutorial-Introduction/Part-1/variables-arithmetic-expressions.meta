@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "timeEvents": [
+    {
+      "name": "start",
+      "targetTime": 12.317640406482596
+    },
+    {
+      "name": "degree.c-line-0",
+      "targetTime": 18.601487081956144
+    },
+    {
+      "name": "degree.c-line-1",
+      "targetTime": 19.601487081956144
+    },
+    {
+      "name": "degree.c-line-2",
+      "targetTime": 21.35463339474069
+    },
+    {
+      "name": "degree.c-line-3",
+      "targetTime": 23.75308872891145
+    },
+    {
+      "name": "degree.c-line-4",
+      "targetTime": 26.095766032054982
+    },
+    {
+      "name": "inserted-char",
+      "targetTime": 28.095766032054982
+    },
+    {
+      "name": "inserted-int",
+      "targetTime": 29.095766032054982
+    },
+    {
+      "name": "inserted-short",
+      "targetTime": 30.095766032054982
+    },
+    {
+      "name": "inserted-long",
+      "targetTime": 31.095766032054982
+    },
+    {
+      "name": "inserted-float",
+      "targetTime": 32.09576603205498
+    },
+    {
+      "name": "inserted-double",
+      "targetTime": 33.09576603205498
+    },
+    {
+      "name": "variable-declaration",
+      "targetTime": 44.61085231121802
+    },
+    {
+      "name": "degree.c-line-5",
+      "targetTime": 47.61085231121802
+    },
+    {
+      "name": "degree.c-line-6",
+      "targetTime": 48.61085231121802
+    },
+    {
+      "name": "degree.c-line-7",
+      "targetTime": 49.93398721484327
+    },
+    {
+      "name": "hex-degression",
+      "targetTime": 72.11206723461983
+    },
+    {
+      "name": "bin-base",
+      "targetTime": 75.61206723461983
+    },
+    {
+      "name": "hex-base",
+      "targetTime": 78.11206723461983
+    },
+    {
+      "name": "bin-values",
+      "targetTime": 84.91206723461978
+    },
+    {
+      "name": "hex-values",
+      "targetTime": 91.71206723461974
+    },
+    {
+      "name": "bin-hex-association-scale",
+      "targetTime": 112.2120672346197
+    },
+    {
+      "name": "bin-hex-association",
+      "targetTime": 115.2120672346197
+    },
+    {
+      "name": "bin-hex-first",
+      "targetTime": 119.2120672346197
+    },
+    {
+      "name": "bin-hex-second",
+      "targetTime": 120.2120672346197
+    },
+    {
+      "name": "bin-hex-third",
+      "targetTime": 121.2120672346197
+    },
+    {
+      "name": "bin-hex-fourth",
+      "targetTime": 122.2120672346197
+    },
+    {
+      "name": "end-hex-degression",
+      "targetTime": 124.73407981460626
+    },
+    {
+      "name": "variable-allocation",
+      "targetTime": 127.73407981460626
+    },
+    {
+      "name": "variable-assignment",
+      "targetTime": 131.73407981460628
+    },
+    {
+      "name": "end-assignment",
+      "targetTime": 144.73407981460628
+    },
+    {
+      "name": "degree.c-line-8",
+      "targetTime": 146.73407981460628
+    },
+    {
+      "name": "degree.c-line-9",
+      "targetTime": 147.73407981460628
+    },
+    {
+      "name": "degree.c-line-10",
+      "targetTime": 148.73407981460628
+    },
+    {
+      "name": "degree.c-line-11",
+      "targetTime": 149.73407981460628
+    },
+    {
+      "name": "degree.c-line-12",
+      "targetTime": 150.73407981460628
+    },
+    {
+      "name": "degree.c-line-13",
+      "targetTime": 151.73407981460628
+    },
+    {
+      "name": "degree.c-line-14",
+      "targetTime": 154.89143240429257
+    },
+    {
+      "name": "fahr-lower",
+      "targetTime": 158.89143240429257
+    },
+    {
+      "name": "while-loop",
+      "targetTime": 163.94314179176465
+    },
+    {
+      "name": "celsius",
+      "targetTime": 166.94314179176465
+    },
+    {
+      "name": "fahr",
+      "targetTime": 167.94314179176465
+    },
+    {
+      "name": "quotient",
+      "targetTime": 168.94314179176465
+    },
+    {
+      "name": "example-1",
+      "targetTime": 170.94314179176465
+    },
+    {
+      "name": "zero-substitution",
+      "targetTime": 171.94314179176465
+    },
+    {
+      "name": "thirtytwo-subtraction",
+      "targetTime": 172.94314179176465
+    },
+    {
+      "name": "five-and-fivenineth-evaluation",
+      "targetTime": 173.94314179176465
+    },
+    {
+      "name": "after-division-truncation",
+      "targetTime": 174.94314179176465
+    },
+    {
+      "name": "end-degrees",
+      "targetTime": 175.94314179176465
+    },
+    {
+      "name": "printf",
+      "targetTime": 180.08451696947267
+    },
+    {
+      "name": "table",
+      "targetTime": 182.08451696947267
+    },
+    {
+      "name": "table-entry-0",
+      "targetTime": 183.08451696947267
+    },
+    {
+      "name": "table-entry-1",
+      "targetTime": 184.08451696947267
+    },
+    {
+      "name": "table-entry-2",
+      "targetTime": 185.08451696947267
+    },
+    {
+      "name": "table-entry-3",
+      "targetTime": 186.08451696947267
+    },
+    {
+      "name": "table-entry-4",
+      "targetTime": 187.08451696947267
+    },
+    {
+      "name": "table-entry-5",
+      "targetTime": 188.08451696947267
+    },
+    {
+      "name": "table-entry-6",
+      "targetTime": 189.94413117495108
+    },
+    {
+      "name": "run-loop",
+      "targetTime": 190.76054868668686
+    },
+    {
+      "name": "comand-loop",
+      "targetTime": 195.76054868668686
+    },
+    {
+      "name": "execute-loop",
+      "targetTime": 196.76054868668686
+    },
+    {
+      "name": "while (fahr <= upper)-0;",
+      "targetTime": 197.76054868668686
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-0;",
+      "targetTime": 199.26054868668686
+    },
+    {
+      "name": "celsius-hex-0;",
+      "targetTime": 204.15847421372075
+    },
+    {
+      "name": "printf-celsius-fahr-0;",
+      "targetTime": 208.05898232744235
+    },
+    {
+      "name": "fahr = fahr + step-0;",
+      "targetTime": 215.6453421390821
+    },
+    {
+      "name": "while (fahr <= upper)-1;",
+      "targetTime": 218.1453421390821
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-1;",
+      "targetTime": 219.6453421390821
+    },
+    {
+      "name": "printf-celsius-fahr-1;",
+      "targetTime": 222.6453421390821
+    },
+    {
+      "name": "fahr = fahr + step-1;",
+      "targetTime": 228.6453421390821
+    },
+    {
+      "name": "while (fahr <= upper)-2;",
+      "targetTime": 230.18534213908208
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-2;",
+      "targetTime": 230.23534213908206
+    },
+    {
+      "name": "printf-celsius-fahr-2;",
+      "targetTime": 230.33534213908203
+    },
+    {
+      "name": "fahr = fahr + step-2;",
+      "targetTime": 230.55534213908197
+    },
+    {
+      "name": "while (fahr <= upper)-3;",
+      "targetTime": 230.64534213908195
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-3;",
+      "targetTime": 230.69534213908193
+    },
+    {
+      "name": "printf-celsius-fahr-3;",
+      "targetTime": 230.7953421390819
+    },
+    {
+      "name": "fahr = fahr + step-3;",
+      "targetTime": 231.01534213908184
+    },
+    {
+      "name": "while (fahr <= upper)-4;",
+      "targetTime": 231.1053421390818
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-4;",
+      "targetTime": 231.1553421390818
+    },
+    {
+      "name": "printf-celsius-fahr-4;",
+      "targetTime": 231.25534213908176
+    },
+    {
+      "name": "fahr = fahr + step-4;",
+      "targetTime": 231.4753421390817
+    },
+    {
+      "name": "while (fahr <= upper)-5;",
+      "targetTime": 231.56534213908168
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-5;",
+      "targetTime": 231.61534213908166
+    },
+    {
+      "name": "printf-celsius-fahr-5;",
+      "targetTime": 231.71534213908163
+    },
+    {
+      "name": "fahr = fahr + step-5;",
+      "targetTime": 231.93534213908157
+    },
+    {
+      "name": "while (fahr <= upper)-6;",
+      "targetTime": 232.02534213908154
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-6;",
+      "targetTime": 232.07534213908153
+    },
+    {
+      "name": "printf-celsius-fahr-6;",
+      "targetTime": 232.1753421390815
+    },
+    {
+      "name": "fahr = fahr + step-6;",
+      "targetTime": 232.39534213908144
+    },
+    {
+      "name": "while (fahr <= upper)-7;",
+      "targetTime": 232.4853421390814
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-7;",
+      "targetTime": 232.5353421390814
+    },
+    {
+      "name": "printf-celsius-fahr-7;",
+      "targetTime": 232.63534213908136
+    },
+    {
+      "name": "fahr = fahr + step-7;",
+      "targetTime": 232.8553421390813
+    },
+    {
+      "name": "while (fahr <= upper)-8;",
+      "targetTime": 232.94534213908128
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-8;",
+      "targetTime": 232.99534213908126
+    },
+    {
+      "name": "printf-celsius-fahr-8;",
+      "targetTime": 233.09534213908123
+    },
+    {
+      "name": "fahr = fahr + step-8;",
+      "targetTime": 233.31534213908117
+    },
+    {
+      "name": "while (fahr <= upper)-9;",
+      "targetTime": 233.40534213908114
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-9;",
+      "targetTime": 233.45534213908113
+    },
+    {
+      "name": "printf-celsius-fahr-9;",
+      "targetTime": 233.5553421390811
+    },
+    {
+      "name": "fahr = fahr + step-9;",
+      "targetTime": 233.77534213908103
+    },
+    {
+      "name": "while (fahr <= upper)-10;",
+      "targetTime": 233.865342139081
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-10;",
+      "targetTime": 233.915342139081
+    },
+    {
+      "name": "printf-celsius-fahr-10;",
+      "targetTime": 234.01534213908096
+    },
+    {
+      "name": "fahr = fahr + step-10;",
+      "targetTime": 234.2353421390809
+    },
+    {
+      "name": "while (fahr <= upper)-11;",
+      "targetTime": 234.32534213908087
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-11;",
+      "targetTime": 234.37534213908086
+    },
+    {
+      "name": "printf-celsius-fahr-11;",
+      "targetTime": 234.47534213908082
+    },
+    {
+      "name": "fahr = fahr + step-11;",
+      "targetTime": 234.69534213908076
+    },
+    {
+      "name": "while (fahr <= upper)-12;",
+      "targetTime": 234.78534213908074
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-12;",
+      "targetTime": 234.83534213908072
+    },
+    {
+      "name": "printf-celsius-fahr-12;",
+      "targetTime": 234.9353421390807
+    },
+    {
+      "name": "fahr = fahr + step-12;",
+      "targetTime": 235.15534213908063
+    },
+    {
+      "name": "while (fahr <= upper)-13;",
+      "targetTime": 235.2453421390806
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-13;",
+      "targetTime": 235.2953421390806
+    },
+    {
+      "name": "printf-celsius-fahr-13;",
+      "targetTime": 235.39534213908055
+    },
+    {
+      "name": "fahr = fahr + step-13;",
+      "targetTime": 235.6153421390805
+    },
+    {
+      "name": "while (fahr <= upper)-14;",
+      "targetTime": 235.70534213908047
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-14;",
+      "targetTime": 235.75534213908045
+    },
+    {
+      "name": "printf-celsius-fahr-14;",
+      "targetTime": 235.85534213908042
+    },
+    {
+      "name": "fahr = fahr + step-14;",
+      "targetTime": 236.07534213908036
+    },
+    {
+      "name": "while (fahr <= upper)-15;",
+      "targetTime": 236.16534213908034
+    },
+    {
+      "name": "celsius = 5 * (fahr - 32) / 9;-15;",
+      "targetTime": 236.21534213908032
+    },
+    {
+      "name": "printf-celsius-fahr-15;",
+      "targetTime": 236.3153421390803
+    },
+    {
+      "name": "fahr = fahr + step-15;",
+      "targetTime": 236.53534213908023
+    },
+    {
+      "name": "for-loop",
+      "targetTime": 237.57222879379714
+    },
+    {
+      "name": "for-loop-0",
+      "targetTime": 239.57222879379714
+    },
+    {
+      "name": "for-loop-1",
+      "targetTime": 241.57222879379714
+    },
+    {
+      "name": "for-loop-2",
+      "targetTime": 245.57222879379714
+    },
+    {
+      "name": "for-loop-3",
+      "targetTime": 247.57222879379714
+    },
+    {
+      "name": "lean-loop",
+      "targetTime": 253.59502663558902
+    },
+    {
+      "name": "exercises",
+      "targetTime": 263.94360658831306
+    }
+  ],
+  "seed": 1274622519
+}

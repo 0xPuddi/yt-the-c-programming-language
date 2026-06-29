@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "timeEvents": [
+    {
+      "name": "start",
+      "targetTime": 0.6
+    },
+    {
+      "name": "end-getting-started",
+      "targetTime": 24.6
+    }
+  ],
+  "seed": 3443003445
+}
