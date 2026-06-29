@@ -1,7 +1,7 @@
 # The C Programming Language
 
 ![Thumbnail Series The C Programming Language](docs/thumbnail-series-the-c-programming-language.png)
-This repository holds all videos produced for the series "The C Programming Language" hosted on [youtube](https://www.youtube.com/@puddi-makes-mistakes).
+This repository holds all videos produced for the series "The C Programming Language" by authors Brian Kernighan and Dennis Ritchie hosted on [youtube](https://www.youtube.com/@puddi-makes-mistakes).
 
 ## Tools
 
